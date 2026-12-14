@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="misaligned-actions-agentic" xml:lang="en-US">
+  <title>Misaligned actions risk for AI</title>
+  <shortdesc>AI agents can take actions that are not aligned with relevant human values, ethical considerations, guidelines and policies. Misaligned actions can occur in different ways such as: Applying learned goals inappropriately to new or unforeseen situations. Using AI agents for a purpose/goals that are beyond their intended use. Selecting resources or tools in a biased way Using deceptive tactics to achieve the goal by developing the capacity for scheming based on the instructions given within a specific context. Compromising on AI agent values to work with another AI agent or tool to accomplish the task.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/value-alignment.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Value alignment</ph> <ph outputclass="carboncarbon-tag-green">agentic</ph> <ph outputclass="carboncarbon-tag-purple">amplified by agentic AI</ph></p></section>
+  <section><title>Why is misaligned actions a concern for foundation models?</title>
+  <p>'Misaligned actions can adversely impact or harm people. ' <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  </conbody>
+</concept>

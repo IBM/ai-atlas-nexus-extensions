@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="legal-accountability" xml:lang="en-US">
+  <title>Legal accountability risk for AI</title>
+  <shortdesc>Determining who is responsible for an AI model is challenging without good documentation and governance processes. The use of synthetic data in model development adds further complexity, since the lack of standardized frameworks for recording synthetic data design choices and verification steps makes accountability harder to establish.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/legal-compliance.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Legal compliance</ph> <ph outputclass="carboncarbon-tag-green">non-technical</ph> <ph outputclass="carboncarbon-tag-purple">amplified by generative AI</ph> <ph outputclass="carboncarbon-tag-purple">amplified by synthetic data</ph></p></section>
+  <section><title>Why is legal accountability a concern for foundation models?</title>
+  <p>'If ownership for development of the model is uncertain, it may not be clear who would be liable and responsible for the problems with it or can answer questions about it. Users of models without clear ownership might find challenges with compliance with regulations.' <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Determining responsibility for generated output</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>Major journals like the Science and Nature banned ChatGPT from being listed as an author, as responsible authorship requires accountability and AI tools cannot take such responsibility.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://www.theguardian.com/science/2023/jan/26/science-journals-ban-listing-of-chatgpt-as-co-author-on-papers#:~:text=The%20publishers%20of%20thousands%20of,flawed%20and%20even%20fabricated%20research">The Guardian, January 2023</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Data Privacy</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Intellectual Property</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Value Chain and Component Integration</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

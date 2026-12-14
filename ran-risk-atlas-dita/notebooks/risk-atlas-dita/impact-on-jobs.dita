@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="impact-on-jobs" xml:lang="en-US">
+  <title>Impact on Jobs risk for AI</title>
+  <shortdesc>Widespread adoption of foundation model-based AI systems might lead to people's job loss as their work is automated if they are not reskilled.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/societal-impact.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Societal impact</ph> <ph outputclass="carboncarbon-tag-green">non-technical</ph> <ph outputclass="carboncarbon-tag-purple">amplified by generative AI</ph></p></section>
+  <section><title>Why is impact on Jobs a concern for foundation models?</title>
+  <p>Job loss might lead to a loss of income and thus might negatively impact the society and human welfare. Reskilling might be challenging given the pace of the technology evolution. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Replacing Human Workers</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>According to the news article, AI technology replicating individuals' faces and voices is becoming more prominent in Hollywood. The actors’ concerns highlight a broader anxiety among entertainers and people in many other creative professions. Many fear that without strict regulation, their work gets replicated and remixed by artificial intelligence tools. Transformation on that scale will cut their control over their work and hurts their ability to earn a living. One of their key concerns is AI replacing non-speaking background roles by instead using a digital likeness.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://www.reuters.com/technology/actors-decry-existential-crisis-over-ai-generated-synthetic-actors-2023-07-21/">Reuters, July 2023</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  </conbody>
+</concept>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="data-contamination" xml:lang="en-US">
+  <title>Data contamination risk for AI</title>
+  <shortdesc>Data contamination occurs when incorrect data is used for training. For example, data that is not aligned with model's purpose or data that is already set aside for other development tasks such as testing and evaluation.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/accuracy.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Accuracy</ph> <ph outputclass="carboncarbon-tag-green">training-data</ph> <ph outputclass="carboncarbon-tag-purple">amplified by generative AI</ph></p></section>
+  <section><title>Why is data contamination a concern for foundation models?</title>
+  <p>Data that differs from the intended training data might skew model accuracy and affect model outcomes. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Information Security</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Value Chain and Component Integration</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI04:2026 Agentic Supply Chain Vulnerabilities</xref> (OWASP Top 10 for Agentic Applications)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI08:2026 Cascading Failures</xref> (OWASP Top 10 for Agentic Applications)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm032025-supply-chain/">LLM03:2025 Supply Chain</xref> (OWASP Top 10 for Large Language Model Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

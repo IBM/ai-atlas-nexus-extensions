@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="personal-information-in-prompt" xml:lang="en-US">
+  <title>Personal information in prompt risk for AI</title>
+  <shortdesc>Personal information or sensitive personal information that is included as a part of a prompt that is sent to the model.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/privacy.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Privacy</ph> <ph outputclass="carboncarbon-tag-green">inference</ph> <ph outputclass="carboncarbon-tag-purple">specific to generative AI</ph></p></section>
+  <section><title>Why is personal information in prompt a concern for foundation models?</title>
+  <p>If personal information or sensitive personal information is included in the prompt, it might be unintentionally disclosed in the models' output. In addition to accidental disclosure, prompt data might be stored or later used for other purposes like model evaluation and retraining, and might appear in their output if not properly removed. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Disclose personal health information in ChatGPT prompts</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>According to the source article, some people on social media shared about using ChatGPT as their makeshift therapists. Articles contend that users might include personal health information in their prompts during the interaction, which might raise privacy concerns. The information might be shared with the company that own the technology and might be used for training or tuning or even shared with unspecified third parties.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://theconversation.com/chatgpt-is-a-data-privacy-nightmare-if-youve-ever-posted-online-you-ought-to-be-concerned-199283">The Conversation, February 2023</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Data Privacy</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/">LLM02:2025 Sensitive Information Disclosure</xref> (OWASP Top 10 for Large Language Model Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

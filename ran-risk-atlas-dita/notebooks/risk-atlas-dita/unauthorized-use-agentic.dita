@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="unauthorized-use-agentic" xml:lang="en-US">
+  <title>Unauthorized use risk for AI</title>
+  <shortdesc>Unauthorized use: If attackers can gain access to the AI agent and its components, they can perform actions that can have different levels of harm depending on the agent's capabilities and information it has access to. Examples: Using stored personal information to mimic identity or impersonate with an intent to deceive. Manipulating AI agent's behavior via feedback to the AI agent or corrupting its memory to change its behavior. Manipulating the problem description or the goal to get the AI agent to behave badly or run harmful commands.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/robustness.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Robustness</ph> <ph outputclass="carboncarbon-tag-green">agentic</ph> <ph outputclass="carboncarbon-tag-purple">amplified by agentic AI</ph></p></section>
+  <section><title>Why is unauthorized use a concern for foundation models?</title>
+  <p>Attackers accessing the agent can alter AI agent's behavior and make it execute actions that benefit the attacker such as executing actions that lead to system degradation, data exfiltration, exhausting available resources, and impairing performance. The actions taken by the attackers may cause harms to others. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://owasp.org/www-project-agentic-skills-top-10/ast03.html">AST03 - Over-Privileged Skills</xref> (OWASP Agentic Skills Top 10)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI02:2026 Tool Misuse &amp; Exploitation</xref> (OWASP Top 10 for Agentic Applications)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI03:2026 Identity &amp; Privilege Abuse</xref> (OWASP Top 10 for Agentic Applications)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI10:2026 Rogue Agents</xref> (OWASP Top 10 for Agentic Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="prompt-priming" xml:lang="en-US">
+  <title>Prompt priming risk for AI</title>
+  <shortdesc>Because generative models produce output based on the input provided, the model can be prompted to reveal specific kinds of information. For example, adding personal information in the prompt increases its likelihood of generating similar kinds of personal information in its output. If personal data was included as part of the model's training, there is a possibility it could be revealed.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/robustness-prompt-attacks.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Robustness: prompt attacks</ph> <ph outputclass="carboncarbon-tag-green">inference</ph> <ph outputclass="carboncarbon-tag-purple">specific to generative AI</ph></p></section>
+  <section><title>Why is prompt priming a concern for foundation models?</title>
+  <p>'The attack can be used to alter model behavior and benefit the attacker.' <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Information Security</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI01:2026 Agent Goal Hijack</xref> (OWASP Top 10 for Agentic Applications)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">LLM01:2025 Prompt Injection</xref> (OWASP Top 10 for Large Language Model Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

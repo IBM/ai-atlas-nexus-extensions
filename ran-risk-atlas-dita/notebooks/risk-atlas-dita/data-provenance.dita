@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="data-provenance" xml:lang="en-US">
+  <title>Uncertain data provenance risk for AI</title>
+  <shortdesc>Data provenance refers to the traceability of data (including synthetic data), which includes its ownership, origin, transformations, and generation. Proving that the data is the same as the original source with correct usage terms is difficult without standardized methods for verifying data sources or generation.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/transparency.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Transparency</ph> <ph outputclass="carboncarbon-tag-green">training-data</ph> <ph outputclass="carboncarbon-tag-purple">amplified by generative AI</ph> <ph outputclass="carboncarbon-tag-purple">amplified by synthetic data</ph></p></section>
+  <section><title>Why is uncertain data provenance a concern for foundation models?</title>
+  <p>Not all data sources are trustworthy. Data might be unethically collected, manipulated, or falsified. Verifying that data provenance is challenging due to factors such as data volume, data complexity, data source varieties, poor data management, and synthetic data generation methods. Using such data can result in undesirable behaviors in the model. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Value Chain and Component Integration</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm032025-supply-chain/">LLM03:2025 Supply Chain</xref> (OWASP Top 10 for Large Language Model Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

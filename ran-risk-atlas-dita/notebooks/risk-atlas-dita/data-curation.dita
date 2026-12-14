@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="data-curation" xml:lang="en-US">
+  <title>Improper data curation risk for AI</title>
+  <shortdesc>Improper collection, generation, and preparation of training or tuning data can result in data label errors, conflicting information or misinformation.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/value-alignment.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Value alignment</ph> <ph outputclass="carboncarbon-tag-green">training-data</ph> <ph outputclass="carboncarbon-tag-purple">amplified by generative AI</ph> <ph outputclass="carboncarbon-tag-purple">amplified by synthetic data</ph></p></section>
+  <section><title>Why is improper data curation a concern for foundation models?</title>
+  <p>Improper data curation, including errors in synthetic data generation, can adversely affect how a model is trained, resulting in a model that does not behave in accordance with the intended values. Correcting problems after the model is trained and deployed might be insufficient for guaranteeing proper behavior. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Value Chain and Component Integration</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm032025-supply-chain/">LLM03:2025 Supply Chain</xref> (OWASP Top 10 for Large Language Model Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

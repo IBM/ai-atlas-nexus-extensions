@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="unreliable-source-attribution" xml:lang="en-US">
+  <title>Unreliable source attribution risk for AI</title>
+  <shortdesc>Source attribution is the AI system's ability to describe from what training data it generated a portion or all its output. Since current techniques are based on approximations, attributions might be incorrect.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/explainability.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Explainability</ph> <ph outputclass="carboncarbon-tag-green">output</ph> <ph outputclass="carboncarbon-tag-purple">specific to generative AI</ph> <ph outputclass="carboncarbon-tag-purple">amplified by synthetic data</ph></p></section>
+  <section><title>Why is unreliable source attribution a concern for foundation models?</title>
+  <p>Low-quality attributions make it difficult for users, model validators, and auditors to understand and trust the model. The use of synthetic data can complicate source attribution, as the model may be unable to identify synthetic data or accurately identify the original source of the synthetic data, potentially leading to incorrect or misleading attributions. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Information Security</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

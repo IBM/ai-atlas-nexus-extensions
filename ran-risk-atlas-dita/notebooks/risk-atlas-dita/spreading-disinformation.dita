@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="spreading-disinformation" xml:lang="en-US">
+  <title>Spreading disinformation risk for AI</title>
+  <shortdesc>Generative AI models might be used to intentionally create misleading or false information to deceive or influence a targeted audience.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/misuse.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Misuse</ph> <ph outputclass="carboncarbon-tag-green">output</ph> <ph outputclass="carboncarbon-tag-purple">specific to generative AI</ph></p></section>
+  <section><title>Why is spreading disinformation a concern for foundation models?</title>
+  <p>Spreading disinformation might affect human's ability to make informed decisions. A model that has this potential must be properly governed. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Generation of False Information</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>According to the cited news articles, generative AI poses a threat to democratic elections by making it easier for malicious actors to create and spread false content to sway election outcomes. The examples that are cited include:&lt;ul&gt;&lt;li&gt;Robocall messages that are generated in a candidate’s voice instructed voters to cast ballots on the wrong date.&lt;/li&gt;&lt;li&gt;Synthesized audio recordings of a candidate that confessed to a crime or expressing racist views.&lt;/li&gt;&lt;li&gt;AI-generated video footage showed a candidate giving a speech or interview they never gave.&lt;/li&gt;&lt;li&gt;Fake images that are designed to look like local news reports.&lt;/li&gt;&lt;li&gt;Falsely claiming a candidate dropped out of the race.&lt;/li&gt;&lt;/ul&gt;</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://apnews.com/article/artificial-intelligence-misinformation-deepfakes-2024-election-trump-59fb51002661ac5290089060b3ae39a0https://www.theguardian.com/us-news/2023/jul/19/ai-generated-disinformation-us-elections">AP News, May 2023The Guardian, July 2023</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Information Integrity</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm092025-misinformation/">LLM09:2025 Misinformation</xref> (OWASP Top 10 for Large Language Model Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="exclusion" xml:lang="en-US">
+  <title>Exclusion risk for AI</title>
+  <shortdesc>Exclusion refers to the risk that synthetic data generation processes may overlook or fail to consult with marginalized populations. Such exclusion results in synthetic data that does not accurately represent their experiences, needs, or perspectives.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/societal-impact.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Societal impact</ph> <ph outputclass="carboncarbon-tag-green">non-technical</ph> <ph outputclass="carboncarbon-tag-purple">specific to synthetic data</ph></p></section>
+  <section><title>Why is exclusion a concern for foundation models?</title>
+  <p>Exclusion can lead to unfair model outcomes, erosion of trust, and potential harm to marginalized groups, as the synthetic data used to train foundation models may perpetuate existing biases and inequalities, potentially resulting in discriminatory outcomes, the exacerbation of social and economic disparities, and the erosion of trust in AI systems among marginalized communities. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  </conbody>
+</concept>

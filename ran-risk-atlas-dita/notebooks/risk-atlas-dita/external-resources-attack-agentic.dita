@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="external-resources-attack-agentic" xml:lang="en-US">
+  <title>Attack on AI agents' external resources risk for AI</title>
+  <shortdesc>Attackers intentionally create vulnerabilities or exploit existing vulnerabilities in external resources (tools/database/applications/services/other agents) that AI agents rely on to execute their intended actions or to achieve their goals.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/robustness.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Robustness</ph> <ph outputclass="carboncarbon-tag-green">agentic</ph> <ph outputclass="carboncarbon-tag-purple">specific to agentic AI</ph></p></section>
+  <section><title>Why is attack on AI agents' external resources a concern for foundation models?</title>
+  <p>Compromised external resources could impact the AI agent's performance in different ways, such as manipulating AI agents to pursue a different goal, manipulating AI agents to execute undesired actions, capturing and relaying interactions between AI agents to malicious actors, and getting AI agents to share personal or confidential information. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://owasp.org/www-project-agentic-skills-top-10/ast01.html">AST01 - Malicious Skills</xref> (OWASP Agentic Skills Top 10)</li>
+  <li><xref format="html" scope="external" href="https://owasp.org/www-project-agentic-skills-top-10/ast02.html">AST02 - Supply Chain Compromise</xref> (OWASP Agentic Skills Top 10)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

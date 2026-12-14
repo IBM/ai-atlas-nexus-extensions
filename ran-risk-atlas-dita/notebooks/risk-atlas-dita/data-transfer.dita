@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="data-transfer" xml:lang="en-US">
+  <title>Data transfer restrictions risk for AI</title>
+  <shortdesc>Laws and other restrictions can limit or prohibit transferring data.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/data-laws.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Data laws</ph> <ph outputclass="carboncarbon-tag-green">training-data</ph> <ph outputclass="carboncarbon-tag-purple">traditional risk of AI</ph></p></section>
+  <section><title>Why is data transfer restrictions a concern for foundation models?</title>
+  <p>Data transfer restrictions can also impact the availability of the data that is required for training an AI model and can lead to ted data. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Data Restriction Laws</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>As stated in the research article, data localization measures, which restrict the ability to move data globally reduce the capacity to develop tailored AI capacities. It affects AI directly by providing less training data and indirectly by undercutting the building blocks on which AI is built.Examples include China’s data localization laws, and GDPR restrictions on the processing and use of personal data.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://www.brookings.edu/articles/the-impact-of-artificial-intelligence-on-international-trade">Brookings, December 2018</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Value Chain and Component Integration</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

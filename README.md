@@ -57,6 +57,7 @@ Once the extension project is generated, follow the instructions below.
 | Name| Tags | Description|
 | :--- |  :--- | :--- |
 | [AI Atlas Nexus ARES Intgeration](https://github.com/IBM/ai-atlas-nexus-extensions/tree/main/ran-ares-integration) | AI robustness evaluation, AI risks, red-teaming | ARES Integration for AI Atlas Nexus allows you to run AI robustness evaluations on AI Systems derived from use cases.|
+| [AI Atlas Nexus Risk Atlas DITA](https://github.com/IBM/ai-atlas-nexus-extensions/tree/main/ran-risk-atlas-dita) | IBM AI Risk Atlas, DITA, documentation | Exports the IBM AI Risk Atlas entries as DITA concept topics.|
 
 
 ## License

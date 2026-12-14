@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="impact-on-affected-communities" xml:lang="en-US">
+  <title>Impact on affected communities risk for AI</title>
+  <shortdesc>It is important to include the perspectives or concerns of communities that are affected by model outcomes when designing and building models. Failing to include these perspectives makes it difficult to understand the relevant context for the model and to engender trust within these communities.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/societal-impact.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Societal impact</ph> <ph outputclass="carboncarbon-tag-green">non-technical</ph> <ph outputclass="carboncarbon-tag-purple">traditional risk of AI</ph></p></section>
+  <section><title>Why is impact on affected communities a concern for foundation models?</title>
+  <p>Failing to engage with communities that are affected by a model's outcomes might result in harms to those communities and societal backlash. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Harmful Bias and Homogenization</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

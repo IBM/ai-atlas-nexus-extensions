@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="revealing-confidential-information" xml:lang="en-US">
+  <title>Revealing confidential information risk for AI</title>
+  <shortdesc>When confidential information is used in training data, fine-tuning data, or as part of the prompt, models might reveal that data in the generated output. Revealing confidential information is a type of data leakage.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/intellectual-property.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Intellectual property</ph> <ph outputclass="carboncarbon-tag-green">output</ph> <ph outputclass="carboncarbon-tag-purple">amplified by generative AI</ph></p></section>
+  <section><title>Why is revealing confidential information a concern for foundation models?</title>
+  <p>If not properly developed to secure confidential data, the model might reveal confidential information or IP in the generated output and reveal information that was meant to be secret. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Intellectual Property</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/">LLM02:2025 Sensitive Information Disclosure</xref> (OWASP Top 10 for Large Language Model Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

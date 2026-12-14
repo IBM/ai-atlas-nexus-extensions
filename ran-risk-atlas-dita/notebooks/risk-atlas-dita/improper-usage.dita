@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="improper-usage" xml:lang="en-US">
+  <title>Improper usage risk for AI</title>
+  <shortdesc>Improper usage occurs when a model is used for a purpose that it was not originally designed for.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/misuse.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Misuse</ph> <ph outputclass="carboncarbon-tag-green">output</ph> <ph outputclass="carboncarbon-tag-purple">amplified by generative AI</ph></p></section>
+  <section><title>Why is improper usage a concern for foundation models?</title>
+  <p>Reusing a model without understanding its original data, design intent, and goals might result in unexpected and unwanted model behaviors. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Human-AI Configuration</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

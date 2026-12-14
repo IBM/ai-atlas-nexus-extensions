@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="mitigation-maintenance-agentic" xml:lang="en-US">
+  <title>Mitigation and maintenance risk for AI</title>
+  <shortdesc>The large number of components and dependencies that agent systems have complicates keeping them up to date and correcting problems.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/governance.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Governance</ph> <ph outputclass="carboncarbon-tag-green">agentic</ph> <ph outputclass="carboncarbon-tag-purple">amplified by agentic AI</ph></p></section>
+  <section><title>Why is mitigation and maintenance a concern for foundation models?</title>
+  <p>AI agents may interact with other systems, tools, or other agents. Tracing the root cause of failure becomes more difficult and more costly as agent capabilities and complexities increase. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://owasp.org/www-project-agentic-skills-top-10/ast07.html">AST07 - Update Drift</xref> (OWASP Agentic Skills Top 10)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI10:2026 Rogue Agents</xref> (OWASP Top 10 for Agentic Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

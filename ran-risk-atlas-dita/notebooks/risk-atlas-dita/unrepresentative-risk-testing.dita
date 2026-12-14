@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="unrepresentative-risk-testing" xml:lang="en-US">
+  <title>Unrepresentative risk testing risk for AI</title>
+  <shortdesc>Testing is unrepresentative when the test inputs are mismatched with the inputs that are expected during deployment.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/governance.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Governance</ph> <ph outputclass="carboncarbon-tag-green">non-technical</ph> <ph outputclass="carboncarbon-tag-purple">amplified by generative AI</ph></p></section>
+  <section><title>Why is unrepresentative risk testing a concern for foundation models?</title>
+  <p>If the model is evaluated in a use, context, or setting that is not the same as the one expected for deployment, the evaluations might not accurately reflect the risks of the model. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Value Chain and Component Integration</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

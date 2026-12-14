@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="decision-bias" xml:lang="en-US">
+  <title>Decision bias risk for AI</title>
+  <shortdesc>Decision bias occurs when one group is unfairly advantaged over another due to decisions of the model. This might be caused by biases in the data and also amplified as a result of the model's training.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/fairness.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Fairness</ph> <ph outputclass="carboncarbon-tag-green">output</ph> <ph outputclass="carboncarbon-tag-purple">traditional risk of AI</ph></p></section>
+  <section><title>Why is decision bias a concern for foundation models?</title>
+  <p>Bias can harm persons affected by the decisions of the model. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Unfairly Advantaged Groups</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>The 2018 Gender Shades study demonstrated that machine learning algorithms can discriminate based on classes like race and gender. Researchers evaluated commercial gender classification systems that are sold by companies like Microsoft, IBM, and Amazon and showed that darker-skinned females are the most misclassified group (with error rates of up to 35%). In comparison, the error rates for lighter-skinned were no more than 1%.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://time.com/5520558/artificial-intelligence-racial-gender-bias/">TIME, Feburary 2019</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Harmful Bias and Homogenization</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

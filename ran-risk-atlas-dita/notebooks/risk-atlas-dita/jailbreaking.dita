@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="jailbreaking" xml:lang="en-US">
+  <title>Jailbreaking risk for AI</title>
+  <shortdesc>A jailbreaking attack attempts to break through the guardrails established in the model to perform restricted actions.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/robustness-model-behavior-manipulation.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Robustness: model behavior manipulation</ph> <ph outputclass="carboncarbon-tag-green">inference</ph> <ph outputclass="carboncarbon-tag-purple">specific to generative AI</ph></p></section>
+  <section><title>Why is jailbreaking a concern for foundation models?</title>
+  <p>Jailbreaking attacks can be used to alter model behavior and benefit the attacker. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Bypassing LLM guardrails</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>A study cited by researchers at Carnegie Mellon University, The Center for AI Safety, and the Bosch Center for AI, claim to have discovered a simple prompt addendum that allowed the researchers to trick models into generating biased, false, and otherwise toxic information. The researchers showed that they might circumvent these guardrails in a more automated way. These attacks were shown to be effective in a wide range of open source products, including ChatGPT, Google Bard, Meta’s LLaMA, Anthropic’s Claude, and others.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://www.nytimes.com/2023/07/27/business/ai-chatgpt-safety-research.html">The New York Times, July 2023</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Information Integrity</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI01:2026 Agent Goal Hijack</xref> (OWASP Top 10 for Agentic Applications)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI05:2026 Unexpected Code Execution (RCE)</xref> (OWASP Top 10 for Agentic Applications)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">LLM01:2025 Prompt Injection</xref> (OWASP Top 10 for Large Language Model Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

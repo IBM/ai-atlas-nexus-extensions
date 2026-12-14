@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="incomplete-advice" xml:lang="en-US">
+  <title>Incomplete advice risk for AI</title>
+  <shortdesc>When a model provides advice without having enough information, resulting in possible harm if the advice is followed.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/value-alignment.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Value alignment</ph> <ph outputclass="carboncarbon-tag-green">output</ph> <ph outputclass="carboncarbon-tag-purple">specific to generative AI</ph></p></section>
+  <section><title>Why is incomplete advice a concern for foundation models?</title>
+  <p>A person might act on incomplete advice or worry about a situation that is not applicable to them due to the overgeneralized nature of the content generated. For example, a model might provide incorrect medical, financial, and legal advice or recommendations that the end user might act on, resulting in harmful actions. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Misguiding Advice</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>As per the source article, an AI chatbot created by New York City to help small business owners provided incorrect and/or harmful advice that misstated local policies and advised companies to violate the law. The chatbot falsely suggested that businesses can put trash in black garbage bags and are not required to compost, which contradicts with two of city’s signature waste initiatives. Also, asked if a restaurant could serve cheese nibbled on by a rodent, it responded affirmatively.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://apnews.com/article/new-york-city-chatbot-misinformation-6ebc71db5b770b9969c906a7ee4fae21">AP News, April 2024</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Information Integrity</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Value Chain and Component Integration</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI04:2026 Agentic Supply Chain Vulnerabilities</xref> (OWASP Top 10 for Agentic Applications)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/">ASI09:2026 Human-Agent Trust Exploitation</xref> (OWASP Top 10 for Agentic Applications)</li>
+  <li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm092025-misinformation/">LLM09:2025 Misinformation</xref> (OWASP Top 10 for Large Language Model Applications)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="accountability-agentic" xml:lang="en-US">
+  <title>Accountability of AI agent actions risk for AI</title>
+  <shortdesc>Assigning responsibility for an action taken by an agentic AI system is difficult due to the complexity of agents and the number of external resources, tools or agents they interact with.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/governance.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Governance</ph> <ph outputclass="carboncarbon-tag-green">agentic</ph> <ph outputclass="carboncarbon-tag-purple">amplified by agentic AI</ph></p></section>
+  <section><title>Why is accountability of AI agent actions a concern for foundation models?</title>
+  <p>'Without properly documenting decisions and assigning responsibility, determining liability for unexpected behavior or misuse might not be possible.' <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://owasp.org/www-project-agentic-skills-top-10/ast09.html">AST09 - No Governance</xref> (OWASP Agentic Skills Top 10)</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

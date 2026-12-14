@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="impact-environment-agentic" xml:lang="en-US">
+  <title>AI agents' impact on environment risk for AI</title>
+  <shortdesc>Complexity of the tasks and possibility of AI agents performing redundant actions could lead to computational inefficiencies and add to the environmental impact.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/societal-impact.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Societal impact</ph> <ph outputclass="carboncarbon-tag-green">agentic</ph> <ph outputclass="carboncarbon-tag-purple">amplified by agentic AI</ph></p></section>
+  <section><title>Why is AI agents' impact on environment a concern for foundation models?</title>
+  <p>The operation of AI agents could contribute to carbon emissions. If not managed, these could exacerbate climate change. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  </conbody>
+</concept>

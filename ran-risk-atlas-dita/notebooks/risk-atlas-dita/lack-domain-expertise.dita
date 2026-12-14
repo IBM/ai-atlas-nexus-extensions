@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="lack-domain-expertise" xml:lang="en-US">
+  <title>Lack of domain expertise risk for AI</title>
+  <shortdesc>A lack of domain expertise occurs when synthetic data generation processes do not involve sufficient consultation with domain experts. This results in a lack of understanding of the specific requirements and nuances of the domain. This can also lead to synthetic data that may not accurately capture the complexities and challenges of a real-world scenario.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/governance.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Governance</ph> <ph outputclass="carboncarbon-tag-green">non-technical</ph> <ph outputclass="carboncarbon-tag-purple">specific to synthetic data</ph></p></section>
+  <section><title>Why is lack of domain expertise a concern for foundation models?</title>
+  <p>Lack of domain expertise can lead to AI models that are not well-suited to address the specific challenges and needs of a particular domain or generalize effectively to real-world scenarios, potentially resulting in poor model performance, reduced model accuracy, and decreased predictive power. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  </conbody>
+</concept>

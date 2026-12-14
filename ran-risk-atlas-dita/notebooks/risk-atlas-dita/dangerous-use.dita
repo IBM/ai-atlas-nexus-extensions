@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="dangerous-use" xml:lang="en-US">
+  <title>Dangerous use risk for AI</title>
+  <shortdesc>Generative AI models might be used with the sole intention of harming people.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/misuse.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Misuse</ph> <ph outputclass="carboncarbon-tag-green">output</ph> <ph outputclass="carboncarbon-tag-purple">specific to generative AI</ph></p></section>
+  <section><title>Why is dangerous use a concern for foundation models?</title>
+  <p>Large language models are often trained on vast amounts of publicly-available information that may include information on harming others. A model that has this potential must be carefully evaluated for such content and properly governed. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: AI-based Biological Attacks</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>As per the source article, large language models could help in the planning and execution of a biological attack. Several test scenarios are mentioned such as using LLMs to identify biological agents and their relative chances of harm to human life. The article also highlighted the open question which is the level of threat LLMs present beyond the harmful information that is readily available online.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://www.theguardian.com/technology/2023/oct/16/ai-chatbots-could-help-plan-bioweapon-attacks-report-finds">The Guardian, October 2023</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: AI-based Cyberattacks</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>According to the source article, hackers are increasingly experimenting with ChatGPT and other AI tools, enabling a wider range of actors to carry out cyberattacks and scams. Microsoft has warned that state-backed hackers have been using OpenAI’s LLMs to improve their cyberattacks, refining scripts, and improve their targeted techniques. The article also mentions about a case where Microsoft and OpenAI say they detected attempts from attackers and sharp increase in cyberattacks targeting government offices.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://time.com/6717129/hackers-ai-2024-elections/">TIME, February 2024</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">CBRN Information or Capabilities</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

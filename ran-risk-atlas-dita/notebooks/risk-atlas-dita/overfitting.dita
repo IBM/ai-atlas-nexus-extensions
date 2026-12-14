@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="overfitting" xml:lang="en-US">
+  <title>Overfitting risk for AI</title>
+  <shortdesc>Overfitting occurs when a model or algorithm memorizes and fits too closely or exactly to its training data. Overfitting results in a model that might not be able to make accurate predictions or conclusions from any data other than the training data and potentially fails in unexpected scenarios. Overfitting is also related to model collapse, which involves repeatedly training generative models on synthetic data that is generated with LLMs causing the model to lose information and become less accurate.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/accuracy.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Accuracy</ph> <ph outputclass="carboncarbon-tag-green">training-data</ph> <ph outputclass="carboncarbon-tag-purple">amplified by synthetic data</ph></p></section>
+  <section><title>Why is overfitting a concern for foundation models?</title>
+  <p>Overfitting to synthetic data can undermine the broad applicability and adaptability of foundation models, which are designed to be general-purpose and widely applicable. If a foundation model overfits to the synthetic data, it may fail to perform well in diverse real-world scenarios, limiting its potential to provide value and support decision-making in a wide range of contexts. This raises the need to negotiate issues with alignment or contextual relevance for model use and balance the benefits of fine-tuning with the risks of overfitting. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+  </conbody>
+</concept>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="evasion-attack" xml:lang="en-US">
+  <title>Evasion attack risk for AI</title>
+  <shortdesc>Evasion attacks attempt to make a model output incorrect results by slightly perturbing the input data sent to the trained model.</shortdesc>
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icons/robustness-model-behavior-manipulation.png"></image></fig> <ph outputclass="carboncarbon-tag-blue">Robustness: model behavior manipulation</ph> <ph outputclass="carboncarbon-tag-green">inference</ph> <ph outputclass="carboncarbon-tag-purple">amplified by generative AI</ph></p></section>
+  <section><title>Why is evasion attack a concern for foundation models?</title>
+  <p>Evasion attacks alter model behavior, usually to benefit the attacker. <fn>We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Adversarial attacks on autonomous vehicles</entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>A report from the European Union Agency for Cybersecurity (ENISA) found that autonomous vehicles are “highly vulnerable to a wide range of attacks” that could be dangerous for passengers, pedestrians, and people in other vehicles. The report states that an adversarial attack might be used to make the AI 'blind' to pedestrians by manipulating the image recognition component to misclassify pedestrians. This attack could lead to havoc on the streets, as autonomous cars might hit pedestrians on the roads or crosswalks.Other studies demonstrated potential adversarial attacks on autonomous vehicles: &lt;ul&gt;&lt;li&gt;Fooling machine learning algorithms by making minor changes to street sign graphics, such as adding stickers. &lt;/li&gt;&lt;li&gt;Security researchers from Tencent demonstrated how adding three small stickers in an intersection could cause Tesla's autopilot system to swerve into the wrong lane.&lt;/li&gt;&lt;li&gt;Two McAfee researchers demonstrated how using only black electrical tape could trick a 2016 Tesla into a dangerous burst of acceleration by changing a speed limit sign from 35 mph to 85 mph.&lt;/li&gt;&lt;/ul&gt;</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://www.marketwatch.com/story/85-in-a-35-hackers-show-how-easy-it-is-to-manipulate-a-self-driving-tesla-2020-02-19">Market Watch, February 2020</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Information Security</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul>
+  </section>
+  </conbody>
+</concept>

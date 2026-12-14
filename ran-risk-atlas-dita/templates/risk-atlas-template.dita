@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN"
+  "concept.dtd">
+<concept id="toxic-output" xml:lang="en-US"><!--from id field-->
+  <title>Toxic output risk for AI</title><!--from title field-->
+  <shortdesc>Toxic output occurs when the model produces hateful, abusive, and profane
+    (HAP) or obscene content. This also includes behaviors like bullying.</shortdesc><!--from description field-->
+  <conbody>
+  <section><p><fig><image placement="inline" alt="icon" href="icon.png"></image></fig><!--path to icon associated with group field--> <ph outputclass="carboncarbon-tag-blue">from group field</ph> <ph outputclass="carboncarbon-tag-green">from type field</ph> <ph outputclass="carboncarbon-tag-purple">from descriptor field</ph></p></section>
+  <section><title>Why is toxic output a concern for foundation models?</title>
+  <p>Hateful, abusive, and profane (HAP) or obscene content can adversely impact
+    and harm people interacting with the model. <fn><!--disclaimer text for footnote-->We provide examples covered by the press to help explain many of the foundation models' risks. Many of these events covered by the press are either still evolving or have been resolved, and referencing them can help the reader understand the potential risks and work toward mitigations. Highlighting these examples are for illustrative purposes only.</fn></p></section>
+    <div><table frame="all" rowsep="1" colsep="1">
+      <tgroup cols="1">
+        <thead>
+          <row>
+            <entry>Example: Toxic and Aggressive Chatbot Responses<!--get from examples title field--></entry>
+          </row>
+        </thead>
+        <tbody>
+          <row>
+            <entry><p>According to the article and screenshots of conversations with Bing's AI shared
+        on Reddit and Twitter, the chatbot's responses were seen to insult, lie, sulk,
+        gaslight, and emotionally manipulate users. The chatbot also questioned its
+        existence, described someone who found a way to force the bot to disclose
+        its hidden rules as its enemy, and claimed it spied on Microsoft's developers
+        through the webcams on their laptops.</p>
+        <dl><dlentry><dt>Sources:</dt>
+        <dd><xref format="html" scope="external" href="https://www.forbes.com/sites/siladityaray/2023/02/16/bing-chatbots-unhinged-responses-going-viral/?sh=60cd949d110c">Forbes, February 2023</xref></dd><!--from sources text and url fields-->
+        <dd><xref format="html" scope="external" href="dummyurl">another source</xref></dd>
+        </dlentry></dl></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </table>
+  </div>
+  <section><title>Related risks</title>
+  <ul><li><xref format="html" scope="external" href="https://genai.owasp.org/llmrisk/llm02-insecure-output-handling/">LLM02: Insecure Output Handling</xref> (OWASP Top 10 for Large Language Model Applications v1.1)</li>
+  <li><xref format="html" scope="external" href="https://www.nist.gov/itl/ai-risk-management-framework">Harmful Bias or Homogenization</xref> (NIST AI Risk Management Framework (AI RMF))</li>
+  </ul><!--from related risks fields-->
+  </section>
+  </conbody>
+</concept>
